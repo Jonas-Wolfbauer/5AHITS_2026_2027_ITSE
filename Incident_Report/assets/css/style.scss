@@ -1,0 +1,15 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+// Same pink accent as the PDF (report-itse.typ)
+$accent: #c2185b;
+$accent-dark: #880e4f;
+$accent-light: #fce4ec;
+
+a { color: $accent; }
+a:hover, a:focus { color: $accent-dark; }
+h1, h2, h3 { color: $accent; }
+th { background: $accent-light; }
+blockquote { border-left-color: $accent; }
