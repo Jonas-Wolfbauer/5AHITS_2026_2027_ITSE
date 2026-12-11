@@ -3,6 +3,15 @@ title: "Incident Report: *sshole (CVE-2026-123158)"
 lang: de
 ---
 
+<style>
+  /* Pink accent of the PDF; only for this page, the repo keeps its theme */
+  .markdown-body h1, .markdown-body h2, .markdown-body h3, h1, h2, h3 { color: #c2185b; }
+  .markdown-body a, a { color: #c2185b; }
+  .markdown-body a:hover, a:hover { color: #880e4f; }
+  .markdown-body table th, table th { background: #fce4ec; }
+  .markdown-body h1, .markdown-body h2 { border-bottom-color: #f8bbd0; }
+</style>
+
 # Incident Report: \*sshole (CVE-2026-123158)
 
 - **Team:** Wolfbauer Jonas, Schmid Cedric
