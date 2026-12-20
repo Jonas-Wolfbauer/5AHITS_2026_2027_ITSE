@@ -45,7 +45,7 @@ Unser Projekt befindet sich eher auf der unteren Skala dieser Angriffe.
 
 ## Auftrag und Freigabe
 
-Das Projekt wurde von Dipl-Ing. Franz Matejkaund  Dipl.-Ing (FH) Dipl.-Ing. Christian Probst im Fach ITSE abgesegnet und freigegeben. Die Wahl des Ziels fiel bewusst auf Apple TV, weil ein eingespieltes Video sichtbar aber dafür harmlos ist: es werden keine Daten geändert, keine Daten gespeichert / abgeflossen, keine Schäden verursacht.
+Das Projekt wurde von Dipl-Ing. Franz Matejka und  Dipl.-Ing (FH) Dipl.-Ing. Christian Probst im Fach ITSE abgesegnet und freigegeben. Die Wahl des Ziels fiel bewusst auf Apple TV, weil ein eingespieltes Video sichtbar aber dafür harmlos ist: es werden keine Daten geändert, keine Daten gespeichert / abgeflossen, keine Schäden verursacht.
 
 ## Eigene Regeln
 
