@@ -136,7 +136,7 @@ Ursprünglich war geplant auch ChromeCast Geräte zu übernehmen - ursprünglich
 
 # Durchführung
 
-Ein zentrales Python Skript. Auf Basis von ``uv`` statt ``pip`` (moderner). Um das ganze überhaupt zu ermöglichen, haben wir einen Nachmittag geopfert, in jedem Klassen Raum das Script einmal mit jedem Geröt zu pairen.
+Ein zentrales Python Skript. Auf Basis von ``uv`` statt ``pip`` (moderner). Um das ganze überhaupt zu ermöglichen, haben wir einen Nachmittag geopfert, in jedem Klassenraum das Script einmal mit jedem Gerät zu pairen.
 # Ergebnisse
 
 - Alle aufgenommenen Apple TVs ließen sich einzeln zuverlässig ansteuern. (Aufwecken, Video per URL bzw. lokale Datei, Stoppen)
