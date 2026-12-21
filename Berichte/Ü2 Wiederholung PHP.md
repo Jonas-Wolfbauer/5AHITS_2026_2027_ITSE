@@ -327,6 +327,9 @@ if (isset($_GET["laenge"]))
 
 ?>
 ```
+<img width="985" height="391" alt="image" src="https://github.com/user-attachments/assets/881a924d-5986-4301-8a00-a47bbb7292e6" />
+
+
 **Quellen**
 - [Generating a random password in php](https://stackoverflow.com/questions/6101956/generating-a-random-password-in-php)
 
